@@ -1,0 +1,25 @@
+{
+  "name": "EngMaster Hub — Học Tiếng Anh & TOEIC",
+  "short_name": "EngMaster Hub",
+  "description": "Học phát âm IPA 44 âm, từ vựng SRS, ngữ pháp, giao tiếp và luyện thi TOEIC.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Nền tối Obsidian / Carbon dịu mắt + Biến màu mặc định (được cập nhật động theo thanh trượt) */
+:root {
+  --color-slate-950: #090d10;
+  --color-slate-900: #0f1519;
+  --color-slate-800: #192228;
+
+  --accent-grad-from: hsla(158, 66%, 62%, 0.22);
+  --accent-grad-to: hsla(176, 66%, 54%, 0.12);
+  --accent-border: hsla(158, 66%, 68%, 0.44);
+  --accent-glow: hsla(158, 66%, 58%, 0.28);
+  --accent-text-dark: hsl(158, 76%, 84%);
+  --accent-text-light: hsl(158, 66%, 26%);
+  --logo-grad-from: hsl(158, 66%, 54%);
+  --logo-grad-to: hsl(176, 66%, 42%);
+
+  --color-indigo-50: hsl(158, 66%, 96%);
+  --color-indigo-100: hsl(158, 66%, 91%);
+  --color-indigo-200: hsl(158, 64%, 82%);
+  --color-indigo-300: hsl(158, 64%, 71%);
+  --color-indigo-400: hsl(158, 66%, 58%);
+  --color-indigo-500: hsl(158, 66%, 47%);
+  --color-indigo-600: hsl(158, 66%, 38%);
+  --color-indigo-700: hsl(158, 66%, 31%);
+  --color-indigo-800: hsl(158, 64%, 25%);
+  --color-indigo-900: hsl(158, 60%, 19%);
+  --color-indigo-950: hsl(158, 52%, 11%);
+}
+
+/* Hiệu ứng nút menu đang chọn: nền lai sáng dịu nhẹ + viền mảnh phát sáng */
+.nav-pill-active {
+  background: linear-gradient(135deg, var(--accent-grad-from), var(--accent-grad-to));
+  border: 1px solid var(--accent-border);
+  box-shadow: 0 0 18px -5px var(--accent-glow);
+  color: var(--accent-text-light);
+}
+
+.dark .nav-pill-active {
+  color: var(--accent-text-dark);
+}
+
+.logo-soft-badge {
+  background: linear-gradient(135deg, var(--logo-grad-from), var(--logo-grad-to));
+  box-shadow: 0 0 18px -4px var(--accent-glow);
+}
+
+/* Thanh trượt cầu vồng 360 độ trong Color Studio */
+.hue-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 10px;
+  border-radius: 9999px;
+  background: linear-gradient(
+    to right,
+    hsl(0, 78%, 58%),
+    hsl(60, 78%, 58%),
+    hsl(120, 72%, 52%),
+    hsl(180, 74%, 52%),
+    hsl(240, 76%, 62%),
+    hsl(300, 74%, 60%),
+    hsl(360, 78%, 58%)
+  );
+  outline: none;
+}
+
+.hue-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2.5px solid #0f1519;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+}
+
+.soft-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  outline: none;
+}
+
+.soft-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid #0f1519;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+/* Thanh cuộn mảnh, đồng bộ Dark Mode */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.28) transparent;
+}
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.28);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(148, 163, 184, 0.48);
+}
